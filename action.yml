@@ -1,0 +1,7 @@
+name: redirect-test
+description: Test action for org transfer redirect
+runs:
+  using: composite
+  steps:
+    - run: echo "redirect-test action ran"
+      shell: bash
